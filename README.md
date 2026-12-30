@@ -1,82 +1,22 @@
-# 🧬 Clinical Trial Analytics Dashboard
+# Clinical Trial Analytics Dashboard
 
-An interactive healthcare analytics dashboard designed to explore, clean, visualize, and analyze clinical trial datasets using Python, data analytics, and visualization techniques.
-
-The project helps researchers and healthcare analysts understand patient demographics, trial outcomes, treatment patterns, and important clinical insights through interactive dashboards.
-
----
-
-## 🚀 Features
-
-### 📂 Data Management
-- Upload clinical trial datasets (CSV format)
-- Automated data preview
-- Missing value detection
-- Data quality assessment
-
-### 📊 Exploratory Data Analysis (EDA)
-- Patient demographic analysis
-- Age and gender distribution
-- Treatment group comparison
-- Trial status visualization
-- Statistical summaries
-
-### 📈 Interactive Visualizations
-- Interactive charts and graphs
-- Distribution plots
-- Trend analysis
-- Patient outcome visualization
-- Clinical parameter analysis
-
-### 🤖 Machine Learning Analytics
-- Data preprocessing
-- Feature selection
-- Classification model support
-- Performance evaluation metrics
-
-### 🏥 Healthcare Insights
-- Patient population analysis
-- Treatment response analysis
-- Clinical trial monitoring
-- Data-driven decision support
-
----
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|------------|---------|
-| Python | Programming Language |
-| Streamlit | Dashboard Development |
-| Pandas | Data Processing |
-| NumPy | Numerical Analysis |
-| Plotly | Interactive Visualization |
-| Scikit-learn | Machine Learning |
-| Matplotlib | Data Visualization |
-
----
-
-## 📁 Project Structure
-Clinical-Trial-Analytics-Dashboard/
-
-│
-├── app.py # Main Streamlit application
-│
-├── data/
-│ └── clinical_trial.csv # Dataset
-│
-├── models/
-│ └── model files
-│
-├── requirements.txt # Dependencies
-│
-├── README.md # Documentation
-│
-└── LICENSE # Project License
+Explore a sample trial dataset in Streamlit. The dashboard summarizes patient counts, recovery, age and adverse events. It also includes distribution plots, treatment comparisons and exploratory machine learning.
 
 
----
+## Run locally
 
+From the repository root, in a fresh Python environment, run
 
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
+## First review
 
+1. Start with the default data. Inspect the rows and column names before trying the CSV uploader.
+2. Check the patient total against the row count and look for repeated records before interpreting percentages.
+3. Compare age, severity and treatment distributions. Differences between groups can affect the observed recovery rate.
+4. Use the database controls only with fictional data. Saving records can persist them beyond the session.
+
+This is an educational dashboard. Group summaries cannot establish treatment effects and model predictions have not been clinically validated.
